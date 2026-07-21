@@ -1,0 +1,108 @@
+@charset "UFT-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #201b2c;
+    height: 100%;
+    font-size: 1em;
+}
+main.container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main h2 {
+    color: #77ffc0;
+}
+div.cont-img{
+    width: 55vw;
+    height: 100vh;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+div.container-form{
+    width: 45vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+form{
+    width: 60%;
+    border: 1px solid black;
+    padding: 30px 30px;
+    background-color: #2f2841;
+    border-radius: 20px;
+    box-shadow: 0px 10px 40px #00000056;
+}
+form > h1 {
+    text-align: center;
+    color: #00ff88;
+}
+div.input-grup {
+    width: 100%;
+    margin-top: 10px;
+}
+div.input-grup input {
+    background-color: #514869;
+    width: 100%;
+    padding: 0px 15px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0px 10px 20px #00000056;
+}
+div.input-grup label{
+    color: #f0ffffde;
+}
+div.cont-remember {
+    color: #f0ffffde;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    accent-color: white;
+}
+button {
+    background-color: #00ff88;
+    width: 100%;
+    height: 55px;
+    color: #2b134b;
+    box-shadow: 0px 10px 40px -12px #00ff8052;
+    font-weight: 800;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #00cf6f;
+    color: #51268a;
+}
+div.forgot{
+    text-align: center;
+    margin-top: 15px;
+}
+div.forgot > a{
+    color: #f0ffffde;
+    text-decoration: none;
+    font-size: 13px;
+}
+div.forgot > a:hover{
+    text-decoration: underline;
+}
+
