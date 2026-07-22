@@ -57,21 +57,27 @@ form > h1 {
     color: #00ff88;
 }
 div.input-grup {
+    position: relative;
     width: 100%;
     margin-top: 10px;
 }
 div.input-grup input {
-    background-color: #514869;
+    background-color: transparent;
     width: 100%;
-    padding: 0px 15px;
+    padding: 0px 5px;
     height: 50px;
-    border-radius: 10px;
     border: none;
+    border-bottom: 2px solid #00ff88;
     outline: none;
-    box-shadow: 0px 10px 20px #00000056;
 }
 div.input-grup label{
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
     color: #f0ffffde;
+    pointer-events: none;
+    transition: 0.3s ease all;
 }
 div.cont-remember {
     color: #f0ffffde;
@@ -111,3 +117,9 @@ div.forgot > a:hover{
     text-decoration: underline;
 }
 
+.input-grup input:focus ~ label,
+.input-grup input:valid ~ label {
+    top: 0;
+    font-size: 12px;
+    color: #00cf6f;
+}
